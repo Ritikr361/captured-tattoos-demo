@@ -13,17 +13,18 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 
 <!-- ================= NAV ================= -->
 <header class="nav" id="nav">
   <a href="#top" class="brand" aria-label="Captured Tattoos home">
-    <span class="mark" data-logo></span>
+    <img class="mark" src="assets/logo-mark.webp" alt="" width="58" height="45">
     <span class="brand-text"><b>CAPTURED</b><small>TATTOOS</small></span>
   </a>
   <nav class="links">
+    <a href="#film">Film</a>
     <a href="#work">Work</a>
     <a href="#artist">Artist</a>
     <a href="#contact">Contact</a>
@@ -74,6 +75,18 @@
     <span>Fine-line</span><i>✦</i><span>Names &amp; Script</span><i>✦</i><span>Mahadev &amp; Trishul</span><i>✦</i><span>Mandala</span><i>✦</i><span>Realism</span><i>✦</i><span>Cover-ups</span><i>✦</i><span>Butterflies &amp; Florals</span><i>✦</i><span>Portrait Sketches</span><i>✦</i>
   </div>
 </div>
+
+<!-- ================= FILM ================= -->
+<section class="film" id="film">
+  <div class="sec-head">
+    <p class="eyebrow">The Studio Film</p>
+    <h2>30 seconds inside <em>Captured</em></h2>
+  </div>
+  <div class="film-box">
+    <video id="filmVid" src="media/intro.mp4" poster="media/intro.jpg" muted loop playsinline preload="metadata"></video>
+    <button class="sound" id="sound" aria-label="Play with sound"><span class="ico">▶</span> Watch with sound</button>
+  </div>
+</section>
 
 <!-- ================= WORK / GALLERY ================= -->
 <section class="work" id="work">
@@ -136,7 +149,7 @@
 </main>
 
 <footer class="foot">
-  <span class="mark" data-logo></span>
+  <img class="foot-logo" src="assets/logo-full.webp" alt="Captured Tattoos" width="200" height="150" loading="lazy">
   <p>© 2026 Captured Tattoos, Jhabua. Artist <a href="https://www.instagram.com/captured_vihan_1105_/" target="_blank" rel="noopener">@captured_vihan_1105_</a></p>
 </footer>
 
@@ -152,7 +165,7 @@
   <button class="lb-nav next" aria-label="Next">›</button>
 </div>
 
-<script src="data.js?v=4"></script>
-<script src="app.js?v=4"></script>
+<script src="data.js?v=5"></script>
+<script src="app.js?v=5"></script>
 </body>
 </html>

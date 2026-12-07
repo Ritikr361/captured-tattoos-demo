@@ -2,9 +2,14 @@
 const WA = "919691374003";
 const LABEL = {script:"Names & Script",spiritual:"Spiritual",mandala:"Mandala & Bands",floral:"Floral & Butterfly",realism:"Realism",coverup:"Cover-up",sketch:"Sketch"};
 
-// logo (inline so colours follow theme)
-fetch("assets/logo-mark.svg").then(r => r.text()).then(svg => {
-  document.querySelectorAll("[data-logo]").forEach(el => el.innerHTML = svg);
+// studio film: dikhte hi bina awaaz chale, button se awaaz ke saath shuru se
+const film = document.getElementById("filmVid"), sound = document.getElementById("sound");
+new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) film.play().catch(() => {}); else film.pause();
+}), {threshold: 0.4}).observe(film);
+sound.addEventListener("click", () => {
+  film.muted = false; film.loop = false; film.currentTime = 0; film.controls = true;
+  film.play(); sound.hidden = true;
 });
 
 // WhatsApp links
@@ -22,7 +27,7 @@ const grid = document.getElementById("grid");
 const items = window.WORK || [];
 grid.innerHTML = items.map((w, i) => `
   <figure class="card" data-c="${w.c}" data-i="${i}">
-    <img src="${w.img}?v=4" alt="${w.title} tattoo by Captured Tattoos, Jhabua" loading="lazy">
+    <img src="${w.img}?v=5" alt="${w.title} tattoo by Captured Tattoos, Jhabua" loading="lazy">
     ${w.t === "reel" ? '<span class="play" aria-hidden="true"></span>' : ""}
     <figcaption class="meta"><span>${w.title}</span><small>${LABEL[w.c]}</small></figcaption>
   </figure>`).join("");

@@ -162,3 +162,20 @@ h2{font-family:var(--display);font-weight:400;font-size:clamp(2.8rem,6vw,5rem);l
   .lb-nav{position:absolute;bottom:24px}.lb-nav.prev{left:30%}.lb-nav.next{right:30%}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* logo images */
+img.mark{width:58px;height:auto}
+.foot-logo{width:200px;height:auto}
+
+/* studio film */
+.film{padding-bottom:0}
+.film-box{position:relative;max-width:1240px;margin:auto;border-radius:20px;overflow:hidden;border:1px solid var(--line);
+  box-shadow:0 40px 100px -30px rgba(0,0,0,.9),0 0 120px -40px rgba(240,85,43,.35);aspect-ratio:16/9;background:#000}
+.film-box video{width:100%;height:100%;object-fit:cover}
+.sound{position:absolute;left:50%;bottom:28px;translate:-50% 0;display:flex;align-items:center;gap:10px;cursor:pointer;
+  background:rgba(11,11,11,.7);backdrop-filter:blur(10px);color:#fff;border:1px solid #444;border-radius:999px;
+  padding:.8em 1.4em;font:600 .95rem var(--sans);transition:.2s}
+.sound:hover{background:var(--or);border-color:var(--or)}
+.sound .ico{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--or);font-size:.7rem}
+.sound[hidden]{display:none}
+@media (max-width:900px){.film-box{border-radius:12px}.sound{bottom:12px;font-size:.82rem}}
