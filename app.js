@@ -22,7 +22,7 @@ const grid = document.getElementById("grid");
 const items = window.WORK || [];
 grid.innerHTML = items.map((w, i) => `
   <figure class="card" data-c="${w.c}" data-i="${i}">
-    <img src="${w.img}?v=3" alt="${w.title} tattoo by Captured Tattoos, Ratlam" loading="lazy">
+    <img src="${w.img}?v=4" alt="${w.title} tattoo by Captured Tattoos, Jhabua" loading="lazy">
     ${w.t === "reel" ? '<span class="play" aria-hidden="true"></span>' : ""}
     <figcaption class="meta"><span>${w.title}</span><small>${LABEL[w.c]}</small></figcaption>
   </figure>`).join("");
