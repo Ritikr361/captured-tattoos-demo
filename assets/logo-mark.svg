@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" fill="none">
+  <defs>
+    <radialGradient id="lens" cx="0.4" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#9a9a9a"/>
+      <stop offset="0.55" stop-color="#4a4a4a"/>
+      <stop offset="1" stop-color="#1c1c1c"/>
+    </radialGradient>
+    <radialGradient id="glass" cx="0.6" cy="0.6" r="0.6">
+      <stop offset="0" stop-color="#d9d9d9"/>
+      <stop offset="1" stop-color="#555"/>
+    </radialGradient>
+  </defs>
+  <!-- teal C ring -->
+  <path d="M112 30 A62 62 0 1 0 112 136" stroke="#1E8FA0" stroke-width="17" stroke-linecap="butt"/>
+  <!-- camera corner brackets -->
+  <path d="M38 60 V48 H52" stroke="currentColor" stroke-width="4.5" class="ink"/>
+  <path d="M106 118 V130 H92" stroke="currentColor" stroke-width="4.5" class="ink"/>
+  <!-- lens -->
+  <circle cx="72" cy="89" r="27" fill="url(#lens)"/>
+  <circle cx="72" cy="89" r="18" fill="#2a2a2a"/>
+  <circle cx="78" cy="95" r="10" fill="url(#glass)"/>
+  <path d="M60 80 a14 14 0 0 1 12 -6" stroke="#bdbdbd" stroke-width="3" stroke-linecap="round"/>
+  <!-- orange T -->
+  <path d="M90 22 C110 16 140 18 172 20 C168 34 156 44 140 44 C132 44 128 50 128 60
+           L128 118 C126 134 122 148 118 156 C112 144 110 126 112 108 L114 62
+           C114 48 108 40 96 38 C92 34 90 28 90 22 Z" fill="#F0552B"/>
+  <path d="M130 30 q8 -6 16 -2" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <!-- small hand -->
+  <path d="M100 62 v-9 a2 2 0 0 1 4 0 v7 v-10 a2 2 0 0 1 4 0 v10 v-9 a2 2 0 0 1 4 0 v10 v-7 a2 2 0 0 1 4 0
+           v12 c0 6 -4 10 -9 10 c-5 0 -7 -3 -9 -6 l-4 -7 a2 2 0 0 1 3 -2 z" fill="#F0552B"/>
+  <!-- tattoo machine -->
+  <g stroke="currentColor" class="ink" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M124 148 L146 118" stroke-width="5"/>
+    <path d="M138 128 L132 122 M142 123 L136 117 M146 118 L140 112" stroke-width="5"/>
+    <rect x="146" y="96" width="16" height="26" rx="2" transform="rotate(35 154 109)" stroke-width="5"/>
+    <path d="M158 88 L170 72 L188 84 L176 100 Z" stroke-width="5"/>
+    <path d="M170 72 L178 60 M184 50 L176 62" stroke-width="5"/>
+    <rect x="160" y="64" width="9" height="9" transform="rotate(35 164 68)" fill="currentColor" stroke-width="2"/>
+  </g>
+  <path d="M120 156 L126 146" stroke="currentColor" stroke-width="2.5" class="ink"/>
+</svg>
